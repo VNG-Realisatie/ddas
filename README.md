@@ -10,3 +10,5 @@ Op deze plek is de benodigde informatie beschikbaar voor de gegevensuitwisseling
 In de folder met de verschillende versies vind je de schema's van de uitwisselspecificatie voor DDAS.  
 
 Kijk voor toelichting op de [documentatie website](https://vng-realisatie.github.io/ddas).
+
+Een analyse van de gevolgen van quantumcomputers voor de API staat in [analyses/pqc-analyse.md](analyses/pqc-analyse.md). Deze is geen onderdeel van de specificatie.
